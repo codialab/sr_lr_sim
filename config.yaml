@@ -1,0 +1,13 @@
+samples: ['10X_RNA_chr1_3073253_4526737']
+annotation: ../reference/human/gencode.v45.annotation.gtf
+# annotation: example_data/refgenome_screadsim/gencode.vM10.annotation.gtf
+chromosome_sizes: ../reference/human/human.chrom.sizes
+# chromosome_sizes: reference/example/mm10.chrom.sizes
+reference_genome: ../reference/human/GRCh38.primary_assembly.genome.clean.fa
+# reference_genome: example_data/refgenome_screadsim/chr1.fa
+samtools_dir: /home/rebecca/miniconda3/envs/screadsim/bin/
+bedtools_dir: /home/rebecca/miniconda3/envs/screadsim/bin/
+seqtk_dir: /home/rebecca/miniconda3/envs/screadsim/bin/
+fgbio_jarfile: /home/rebecca/miniconda3/envs/screadsim/share/fgbio/fgbio.jar
+real_data: ../real_data/example
+pbsim_model: /home/rebecca/miniconda3/envs/screadsim/data/QSHMM-RSII.model

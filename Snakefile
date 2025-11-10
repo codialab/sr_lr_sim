@@ -3,6 +3,7 @@ include: "rules/common.smk"
 include: "rules/simulate_sr.smk"
 include: "rules/simulate_lr.smk"
 include: "rules/process.smk"
+include: "rules/map_reads.smk"
 
 rule all:
     input:
@@ -19,3 +20,5 @@ rule all:
         expand(f'{DATA_DIR}/{{sample}}/transcripts.fa', sample=SAMPLES),
         expand(f'{DATA_DIR}/{{sample}}/counttable.tsv', sample=SAMPLES),
         expand(f'{LONG_READS}/{{sample}}/{METHOD}_simulated_lr.fq.gz',sample=SAMPLES),
+        expand(f'{LONG_READS}/{{sample}}/mapped_star.bam', sample=SAMPLES),
+        expand(f'{SHORT_READS}/{{sample}}/mapped_star.bam', sample=SAMPLES),
